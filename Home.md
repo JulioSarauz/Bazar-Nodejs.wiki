@@ -1,0 +1,2 @@
+Welcome to the Bazar-Nodejs wiki!
+![](https://www.google.com/search?q=inec&rlz=1C1CHBF_esEC865EC865&sxsrf=ALeKk0390_dL_kDIsWxje7KD1iJ2H0aXNQ:1596506378452&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiFx8bcuYDrAhUDTawKHU_SA4EQ_AUoAXoECBsQAw&biw=1462&bih=794#imgrc=kpoeHHA529cmaM)
